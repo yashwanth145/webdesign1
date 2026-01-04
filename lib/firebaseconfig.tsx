@@ -8,13 +8,14 @@ import { getDatabase } from "firebase/database";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyADjrJ5C5xirQ0Xa1KoEOn4Hqibsc1nkkE",
-  authDomain: "desweb-6557c.firebaseapp.com",
-  projectId: "desweb-6557c",
-  storageBucket: "desweb-6557c.firebasestorage.app",
-  messagingSenderId: "930855412869",
-  appId: "1:930855412869:web:eddbb1392dcbe2fa46b5ec",
-  measurementId: "G-7396F3NH48"
+  apiKey: "AIzaSyDkwwREZ13PhG1M-8oJ-JeBkS_yS_x6nVI",
+  authDomain: "desweb-37328.firebaseapp.com",
+  databaseURL: "https://desweb-37328-default-rtdb.firebaseio.com",
+  projectId: "desweb-37328",
+  storageBucket: "desweb-37328.firebasestorage.app",
+  messagingSenderId: "1028827463079",
+  appId: "1:1028827463079:web:787c2b870c1e90d28cca82",
+  measurementId: "G-HX1FMWJL0K"
 };
 
 // Initialize Firebase
